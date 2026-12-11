@@ -28,5 +28,6 @@ A project focused on providing nutrition-related recommendations through a web a
 
 ### Connect
 - GitHub: [@gugulothuvyshali3](https://github.com/gugulothuvyshali3)
+- - LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/gugulothu-vyshali-4218503a7/)
 
 Thanks for stopping by!
